@@ -1,0 +1,2 @@
+---
+© 2026 Antea Group Iberolatam S.L.U. · Licencia propietaria, ver [LICENSE](https://github.com/Antea-Proyectos/VisorWeb_R-301/blob/master/LICENSE) · [Abrir el visor](https://antea-proyectos.github.io/VisorWeb_R-301/)
